@@ -1,0 +1,2 @@
+# v0.3.3
+Dedicated settings view with Back to grids, Escape, theme support, privacy, beta terms, roadmap and support. Existing grid controls remain mounted and retain their values. Legal text is provisional. Host testing pending.

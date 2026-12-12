@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtensionManifest Version="7.0" ExtensionBundleId="com.griddie.illustrator" ExtensionBundleVersion="0.3.5" ExtensionBundleName="Griddie">
+ <ExtensionList><Extension Id="com.griddie.illustrator.panel" Version="0.3.5"/></ExtensionList>
+ <ExecutionEnvironment><HostList><Host Name="ILST" Version="[28.0,99.9]"/></HostList><LocaleList><Locale Code="All"/></LocaleList><RequiredRuntimeList><RequiredRuntime Name="CSXS" Version="11.0"/></RequiredRuntimeList></ExecutionEnvironment>
+ <DispatchInfoList><Extension Id="com.griddie.illustrator.panel"><DispatchInfo><Resources><MainPath>./index.html</MainPath><ScriptPath>./jsx/illustrator.jsx</ScriptPath></Resources><Lifecycle><AutoVisible>true</AutoVisible></Lifecycle><UI><Type>Panel</Type><Menu>Griddie</Menu><Geometry><Size><Width>370</Width><Height>680</Height></Size><MinSize><Width>310</Width><Height>480</Height></MinSize></Geometry></UI></DispatchInfo></Extension></DispatchInfoList>
+</ExtensionManifest>
