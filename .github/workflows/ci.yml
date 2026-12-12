@@ -1,0 +1,30 @@
+name: Griddie checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  javascript:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify Illustrator source and geometry tests
+        run: |
+          if [ -f apps/illustrator/js/geometry.js ]; then
+            node --check apps/illustrator/js/geometry.js
+            node --check apps/illustrator/js/panel.js
+            node apps/illustrator/tests/geometry.test.js
+          else
+            echo "Illustrator source not yet imported"; exit 1
+          fi
+      - name: Verify Figma source
+        run: |
+          test -f apps/figma/code.js
+          test -f apps/figma/geometry.js
+          test -f apps/figma/manifest.json
+          node --check apps/figma/code.js
+          node --check apps/figma/geometry.js

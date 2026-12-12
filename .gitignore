@@ -1,0 +1,25 @@
+# System and editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+# Packages and dependencies
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+*.log
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+# Local development
+*.local
+# Generated binary artefacts should be tracked deliberately, not accidentally
