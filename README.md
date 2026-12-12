@@ -1,5 +1,9 @@
 # Griddie.
 
+![Griddie promotional visual — conceptual artwork](assets/marketing/griddie-gumroad-landscape-concept.png)
+
+> Promotional artwork is a design concept. For an authentic Illustrator panel capture, see [the screenshot](assets/screenshots/griddie-panel-user-screenshot.png).
+
 **Your grid companion.**  
 **Less setting up. More designing.**
 
@@ -36,6 +40,15 @@ The geometric grid engine generates bounds-constrained paths, but visible stroke
 ## Interface
 
 Dark and light themes, Space Grotesk font preference (local installation required), a dedicated Settings page, fill/stroke output, named presets, and a multi-format colour editor for HEX, RGB, CMYK and HSL. CMYK conversion for Figma is approximate because Figma uses RGB colour channels.
+
+
+## Development packages
+
+- [Illustrator for Windows v0.3.5 beta](releases/beta/Griddie-v0.3.5-Windows-Beta.zip)
+- [Figma v0.3.5 development beta](releases/beta/Griddie-v0.3.5-Figma-Beta.zip)
+- [Previous Illustrator v0.2 fallback](releases/archive/Griddie-v0.2-Windows-Illustrator2026.zip)
+
+These are **development archives**, not signed or externally validated stable installers. See [installation instructions](docs/INSTALLATION.md).
 
 ## Installation
 
